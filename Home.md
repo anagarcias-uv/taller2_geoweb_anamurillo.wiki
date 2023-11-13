@@ -1,54 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GeoWiki</title>
-  <style>
-    body {
-      font-family: 'Arial', sans-serif;
-      margin: 0;
-      padding: 0;
-      background-color: #f4f4f4;
-      color: #333;
-    }
 
-    header {
-      background-color: #2c3e50;
-      color: #ecf0f1;
-      text-align: center;
-      padding: 1em;
-    }
-
-    nav {
-      background-color: #34495e;
-      color: #ecf0f1;
-      padding: 0.5em;
-    }
-
-    nav a {
-      color: #ecf0f1;
-      text-decoration: none;
-      padding: 1em;
-      margin: 0 1em;
-    }
-
-    section {
-      padding: 2em;
-    }
-
-    footer {
-      background-color: #2c3e50;
-      color: #ecf0f1;
-      text-align: center;
-      padding: 1em;
-      position: fixed;
-      bottom: 0;
-      width: 100%;
-    }
-  </style>
-</head>
-<body>
 
   <header>
     <h1>GeoWiki</h1>
@@ -63,29 +15,25 @@
 
   <section id="home">
     <h2>Bienvenido a GeoWiki</h2>
-    <p>Descubre información fascinante sobre nuestro geovisor.</p>
+    <p>Ven y descubre las temáticas de equipamientos presentes en la Comuna 18.</p>
   </section>
 
   <section id="info">
     <h2>Información</h2>
     <p>Aquí encontrarás datos relevantes sobre el geovisor y sus características.</p>
-    <!-- Agrega información del geovisor aquí -->
+    <p>Geovisor web de la comuna 18 de Santiago de Cali Bienvenido al repositorio del Geovisor para la Comuna 18 de Santiago de Cali. Este proyecto tiene como objetivo proporcionar una herramienta interactiva para visualizar información geoespacial relacionada con equipamientos, rutas alimentarias de MIO, Suridad ciudadana, eps de los afiliados y otros datos relevantes en la Comuna 18 Este geovisor contiene un panel de capas el cual permite desplegar, pender y apagar las capas base y las tematicas, ademas permite localizar a ubicacion de usuario mediante un widget ubicado en la parte superior izquierda, en esta seccion tambien se encuentra la herramienta de mediciones la cual actua como una cinta metrica con la cual se puede hacer mediciones sobre el mapa. Finalmente encontramos un panel de busqueda para realizar busqueda de lugares en e mapa.<p>
   </section>
 
   <section id="mapa">
     <h2>Mapa</h2>
-    <!-- Incorpora tu geovisor aquí -->
-    <div>
-      <!-- Aquí puedes insertar el código del geovisor -->
-      <!-- Por ejemplo, si estás usando Leaflet, puedes insertar un contenedor div con un id específico para el mapa -->
-      <!-- <div id="map"></div> -->
-    </div>
+    <a href="https://anagarcias-uv.github.io/taller2_geoweb_anamurillo/" target="_blank">Visitar el geovisor</a>
+   
   </section>
 
   <section id="contacto">
     <h2>Contacto</h2>
     <p>¿Tienes alguna pregunta? Contáctanos.</p>
-    <!-- Agrega información de contacto aquí -->
+    <p>[ana.garcias@correounivalle.edu.co))]</p>
   </section>
 
   <footer>
