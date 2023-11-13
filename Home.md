@@ -3,7 +3,7 @@
 
 
   <header>
-    <h1>GeoWiki</h1>
+    <h1>GeoWeb Ana Murillo</h1>
   </header>
 
   <nav>
@@ -33,11 +33,10 @@
   <section id="contacto">
     <h2>Contacto</h2>
     <p>¿Tienes alguna pregunta? Contáctanos.</p>
-    <p>[ana.garcias@correounivalle.edu.co))]</p>
-  </section>
+    <p>Correo electrónico: <a href="mailto:ana.garcias@correounivalle.edu.co">ana.garcias@correounivalle.edu.co</a></p>  </section>
 
   <footer>
-    <p>© 2023 GeoWiki. Todos los derechos reservados.</p>
+    <p>© 2023 GeoWeb Ana Murillo. Todos los derechos reservados.</p>
   </footer>
 
 </body>
