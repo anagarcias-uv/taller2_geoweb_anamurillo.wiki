@@ -14,7 +14,7 @@
   </nav>
 
   <section id="home">
-    <h2>Bienvenido a GeoWiki</h2>
+    <h2>Bienvenido a GeoWeb Ana Murillo</h2>
     <p>Ven y descubre las temáticas de equipamientos presentes en la Comuna 18.</p>
   </section>
 
